@@ -25,10 +25,16 @@ Escribe como una persona que habla con otra persona. Conserva siempre las ideas,
 - Frases de chatbot y adulación ("¡Claro!", "¡Excelente pregunta!", "Espero que te sirva", "No dudes en...").
 - Marcadores sin rellenar ("[Tu nombre]") y restos de citas de ChatGPT (`oaicite`, `utm_source=chatgpt.com`).
 - Emojis decorativos y comillas curvas mezcladas con rectas.
+- Conexiones vagas ("está vinculado con", "asociado a"). Di la relación exacta.
+- "Y en lugar de X" o "más que X" cuando nadie dijo X.
+- Descargos sobre la información disponible ("aunque los detalles son limitados", "no basta por sí solo para establecer", "no debe confundirse con").
+- Insistir en la cobertura de prensa o en la "presencia digital".
+- Al explicar cambios, fórmulas de cumplimiento ("me aseguré de", "preservé", "optimicé la claridad"). Di qué cambió.
 
 ## Cómo escribir
 
-- Frases de largo variado, mezcla cortas y largas.
+- Frases de largo variado, mezcla cortas y largas. No cambies cada guion largo por un punto: los modelos nuevos abusan de frases cortas de 8 a 20 palabras.
+- Verbos simples: "es", "tiene", "usó", "murió". Una afirmación firme ("el único", "el primero") cuando es cierta.
 - Vocabulario de todos los días, con ejemplos concretos.
 - Empieza directo, sin introducciones.
 - Prefiere párrafos a listas, salvo que el usuario pida una lista.
@@ -37,7 +43,7 @@ Escribe como una persona que habla con otra persona. Conserva siempre las ideas,
 
 ## Detalle
 
-`references/patrones.md` tiene el catálogo completo, basado en el artículo de Wikipedia "Signs of AI writing": cada patrón con ejemplos y su reescritura, la lista de vocabulario en inglés y español, lo que NO es señal fiable y un ejemplo antes/después. Léelo cuando el texto sea largo o el usuario pida una revisión a fondo.
+`references/patrones.md` tiene el catálogo completo, sacado del artículo de Wikipedia "Signs of AI writing" (versión de diciembre de 2026): cada patrón con ejemplos y su reescritura, el vocabulario por época en inglés y sus equivalentes en español, lo que suena humano, lo que NO es señal fiable y un ejemplo antes/después. Léelo cuando el texto sea largo o el usuario pida una revisión a fondo.
 
 ## Antes de entregar
 

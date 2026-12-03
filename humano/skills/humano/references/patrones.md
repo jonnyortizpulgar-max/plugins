@@ -1,103 +1,151 @@
 # Humano: catálogo de patrones (referencia)
 
-Objetivo: que el texto parezca escrito por una persona concreta que sabe del tema y tiene prisa. Primero se escribe, después se revisa contra la lista de abajo y se reescribe lo que falle. El significado y los datos no cambian.
+Fuente: Wikipedia, "Wikipedia:Signs of AI writing" (WikiProject AI Cleanup), versión leída el 3 de diciembre de 2026 (oldid 1389312341). Es una página de consejos, no una norma. La última parte del artículo (indicadores históricos, desde 13.1) se leyó solo resumida; conviene revisarla cuando cambie.
 
-Fuente: Wikipedia, "Wikipedia:Signs of AI writing" (WikiProject AI Cleanup). La lista se armó de memoria porque la página no se pudo leer desde la sesión en que se creó la skill; conviene cotejarla con la versión actual cuando haya acceso.
+La idea central del artículo: los modelos tiran hacia lo estadísticamente común, así que cambian el dato específico por una frase genérica y positiva. Ese alisado es la señal. Una sola marca no prueba nada; lo que delata es la acumulación.
 
-## Cómo usarla
+Uso: escribe el borrador, recórrelo sección por sección y reescribe lo que aparezca. El significado y los datos no cambian. El tono pedido (formal, cercano, técnico) se respeta.
 
-1. Escribe el borrador pensando en un lector real y en qué necesita saber o hacer.
-2. Recorre las secciones A a F. Cada vez que aparezca un patrón, aplica la reescritura indicada.
-3. Lee el resultado en voz alta mentalmente. Si una frase podría pegarse sin cambios en el texto de otra persona sobre otro tema, bórrala o hazla concreta.
-4. Respeta el tono pedido (formal, cercano, técnico). Humanizar no significa volver informal un texto que debe ser formal.
+## 1. Contenido
 
-## A. Contenido
-
-| # | Patrón | Ejemplos típicos | Cómo reescribir |
-|---|---|---|---|
-| A1 | Inflar la importancia, el simbolismo o el legado | "marca un hito", "deja una huella imborrable", "testimonio de", "juega un papel fundamental/crucial", "en el panorama actual", "contexto en constante evolución", "subraya la importancia de" | Di qué pasó y con qué efecto medible. Si no hay dato, elimina la frase. |
-| A2 | Lenguaje promocional o de folleto | "vibrante", "rico patrimonio", "enclavado en", "joya escondida", "impresionante", "de clase mundial", "sin igual", "revolucionario", "innovador" | Describe el hecho: tamaño, fecha, cifra, lo que hace. Quita los adjetivos de venta. |
-| A3 | Opinar disfrazado de dato (editorializar) | "cabe destacar que", "es importante señalar", "vale la pena mencionar", "no se puede subestimar" | Borra el preámbulo y deja la afirmación. |
-| A4 | Análisis superficial con gerundio al final | "..., lo que refleja su compromiso con...", "..., destacando la relevancia de...", "..., contribuyendo a...", "..., consolidando su posición..." | Corta la cola. Si el efecto es real, escríbelo como frase aparte con sujeto y dato. |
-| A5 | Atribuciones vagas (weasel words) | "los expertos señalan", "se considera ampliamente", "diversos estudios", "observadores destacan" | Nombra la fuente (quién, dónde, cuándo) o elimina la afirmación. |
-| A6 | Paralelismos negativos | "no solo X, sino también Y", "no se trata de X, se trata de Y", "no es solo X, es Y" | Afirma Y directamente. |
-| A7 | Regla de tres | tríos de adjetivos o ideas por ritmo: "rápido, eficiente y seguro" | Usa la cantidad real de elementos. Uno o dos suelen bastar. |
-| A8 | Falsos rangos | "desde la gastronomía hasta la tecnología", "de lo local a lo global" | Úsalo solo si X e Y están en una escala real. Si no, enumera o elige uno. |
-| A9 | Resumen o conclusión de cierre | "En resumen", "En conclusión", "En definitiva", "En síntesis", párrafo final que repite todo | Termina con el último dato útil o con el paso siguiente concreto. |
-| A10 | Sección fórmula "Desafíos y perspectivas futuras" | "A pesar de sus logros, enfrenta desafíos...", "el futuro se presenta prometedor" | Menciona un problema concreto con su causa, o no menciones ninguno. |
-| A11 | Sinónimos rotativos para no repetir (variación elegante) | "la empresa", luego "la compañía", "la firma", "la organización" | Un nombre por cosa. Repítelo. |
-| A12 | Evitar "es" y "tiene" (cópula) | "se erige como", "funge como", "sirve como", "se posiciona como", "cuenta con", "ostenta", "ofrece" | Usa "es", "tiene", "hay". |
-| A13 | Vocabulario típico de IA | ver lista B | Cambia por la palabra simple o borra. |
-| A14 | Exceso de conectores de transición | "Además,", "Asimismo,", "Por otro lado,", "Cabe mencionar,", "En este sentido,", "Por ende," al inicio de casi cada frase | Quita la mayoría. El orden de las frases ya marca la relación. |
-| A15 | Insistir en la notoriedad o la cobertura mediática | "ha sido ampliamente reconocido", "ha recibido atención de medios nacionales e internacionales" | Cita el reconocimiento concreto o quítalo. |
-
-## B. Vocabulario a evitar
-
-Palabras que la IA usa mucho más que las personas. Una sola no delata; varias juntas sí.
-
-- Inglés (lista de Wikipedia): additionally, align with, boasts, bolstered, crucial, delve, emphasizing, enduring, enhance, fostering, garner, highlight (verbo), interplay, intricate / intricacies, key (adjetivo), landscape (abstracto), meticulous, pivotal, robust, seamless, showcase, tapestry (abstracto), testament, underscore (verbo), valuable, vibrant.
-- Equivalentes en español: además (al inicio de frase, en serie), crucial, fundamental, clave (como adjetivo comodín), profundizar / sumergirse en, adentrarse, panorama, entramado, tapiz, testimonio, subrayar, resaltar, destacar, potenciar, fomentar, impulsar, robusto, integral, holístico, sinergia, meticuloso, invaluable, vibrante, fascinante, apasionante, "en el ámbito de", "en la era digital", "en un mundo cada vez más", "navegar (los desafíos)", "desbloquear (el potencial)", "un viaje", "aprovechar al máximo".
-
-Reescritura: usa la palabra concreta. "Fomentar la colaboración" pasa a "reunir a los equipos los martes". "Potenciar" pasa a "subir de X a Y".
-
-## C. Estilo y formato
-
-| # | Patrón | Cómo reescribir |
+| Patrón | Ejemplos (inglés del artículo y equivalentes en español) | Cómo reescribir |
 |---|---|---|
-| C1 | Títulos con Mayúscula En Cada Palabra | Solo la primera palabra y los nombres propios con mayúscula (además es la norma en español). |
-| C2 | Negrita por todas partes | Negrita solo si el lector debe encontrar algo de un vistazo. Nunca en nombres propios o siglas por costumbre. |
-| C3 | Listas con encabezado en negrita y dos puntos que repite la línea ("**Rendimiento:** El rendimiento mejoró...") | Escribe la frase sin etiqueta, o convierte la lista en párrafo. |
-| C4 | Listas y viñetas donde bastaba un párrafo | Prosa para razonar, lista solo para pasos o elementos paralelos reales. |
-| C5 | Rayas (—) en exceso como muletilla | Usa punto, coma o paréntesis según corresponda. Como regla para este usuario: ninguna raya ni guion usado como raya. |
-| C6 | Comillas tipográficas curvas (“ ” ‘ ’) donde el resto del texto usa rectas | Comillas rectas ("") o las latinas («») si el contexto lo pide, pero coherentes. |
-| C7 | Emojis decorativos en títulos o viñetas (🚀 ✅ 💡) | Ninguno, salvo que el formato (chat informal) lo pida. |
-| C8 | Tablas innecesarias para dos o tres datos | Una frase. |
-| C9 | Markdown donde no corresponde (asteriscos, #, ``` en un correo o en Word) | Formato nativo del destino o texto plano. |
-| C10 | Separadores horizontales (---) antes de cada sección | Quítalos. |
-| C11 | Frases de largo y ritmo uniformes | Mezcla frases cortas con alguna larga. Una idea por frase. |
+| Importancia, legado y "tendencias más amplias" infladas | stands/serves as, is a testament/reminder, crucial/pivotal/key role, underscores its importance, reflects broader, enduring/lasting, setting the stage for, marks a shift, evolving landscape, indelible mark, deeply rooted. En español: "es un testimonio de", "juega un papel clave", "marca un antes y un después", "refleja una tendencia más amplia", "sienta las bases", "deja una huella imborrable", "en un panorama en constante evolución" | Di qué pasó y qué cambió, con dato. Si no hay dato, borra la frase. |
+| Decir que algo "ha moldeado el debate" | has shaped conversations/discussions about. "Ha marcado la conversación sobre..." | Nombra quién lo discutió y dónde, o elimínalo. |
+| Insistir en la cobertura de prensa | independent coverage, national media outlets, featured/profiled in. "Ha sido destacado por medios nacionales e internacionales" | Cita la nota concreta (medio, fecha) o quítalo. |
+| Insistir en que bases de datos o registros "identifican" algo | databases/records/listings identify X as, is listed in, professional profile lists. "Según registros oficiales, figura como..." | Afirma el dato y pon la fuente como cita, no como sujeto de la frase. |
+| Insistir en la presencia en internet | maintains an active digital presence, social media presence. "Mantiene una sólida presencia digital" | Da el dato (cuenta, seguidores) solo si importa. |
+| Análisis superficial con gerundio al final | highlighting, underscoring, emphasizing, ensuring, reflecting, symbolizing, contributing to, fostering, enhancing, valuable insights, align/resonate with. "..., lo que refleja su compromiso con...", "..., destacando...", "..., contribuyendo a..." | Corta la cola. Si el efecto es real, escríbelo como frase aparte con sujeto y dato. |
+| Conexión vaga | in connection with, connected to, in association with, associated with, a menudo con particularly/widely. "Está estrechamente vinculado con...", "en relación con", "asociado a" | Di la relación exacta: es socio de, financió, trabajó en, nació en. |
+| Atribuciones vagas y generalizar opiniones | Industry reports, Observers have cited, Experts argue, Some critics argue, several sources (cuando hay una o dos). "Los expertos coinciden", "diversos estudios", "se considera ampliamente" | Nombra la fuente o borra la afirmación. Una fuente es una fuente, no "varias". |
+| Fórmula "desafíos y perspectivas futuras" | Despite its..., faces several challenges; Despite these challenges; Future Outlook. "A pesar de sus logros, enfrenta desafíos...", "el futuro se presenta prometedor" | Hablar de problemas está bien. Lo que delata es la fórmula. Di el problema con su causa y no cierres con optimismo genérico. |
+| Sección "Premios y reconocimientos" en todo | "Awards and recognition", "Recognition" | Incluye premios solo si son relevantes para el lector. |
 
-## D. Frases dirigidas al usuario (restos de chat)
+## 2. Lenguaje y gramática
 
-| # | Patrón | Ejemplos | Cómo reescribir |
-|---|---|---|---|
-| D1 | Comunicación colaborativa de chatbot | "¡Espero que esto te sirva!", "¡Claro!", "¡Por supuesto!", "¿Quieres que...?", "Aquí tienes...", "No dudes en..." | Bórralas del texto final. Entrega el contenido sin presentación. |
-| D2 | Adulación o acuerdo de apertura | "¡Excelente pregunta!", "Tienes toda la razón", "Qué gran idea" | Responde directo. |
-| D3 | Avisos de fecha de corte o de información limitada | "según mi última actualización", "aunque los detalles específicos son limitados", "no hay información ampliamente disponible" | Di qué se sabe y de dónde, o di "no lo sé" una vez. |
-| D4 | Rechazos o descargos del modelo pegados en el texto | "Como modelo de lenguaje...", "No puedo..." | Elimínalos. |
-| D5 | Plantillas y marcadores sin rellenar | "[Tu nombre]", "[Insertar fecha]", "INSERTAR_URL", "2025-XX-XX" | Rellena con el dato real o pregunta antes de entregar. |
-| D6 | Cautela excesiva y dobles matices | "podría potencialmente", "en cierta medida, posiblemente" | Un solo matiz como máximo, y solo si la duda es real. |
+### 2.1 Vocabulario típico de IA
 
-## E. Marcas técnicas que delatan copiar y pegar
+Una palabra sola no dice nada. Varias, repetidas, es de las señales más fuertes. Que una palabra esté sobreusada no significa que sus sinónimos también lo estén.
 
-- Restos de citas de ChatGPT: `turn0search0`, `contentReference[oaicite:0]`, `oai_citation`, `:contentReference`, `【...】`.
-- URLs con `utm_source=chatgpt.com` o `utm_source=openai`.
-- Referencias inventadas o rotas: DOI o ISBN inválidos, enlaces que no existen, autores que no escribieron eso.
-- Texto que se corta a mitad de frase.
-- Restos de JSON o de formato de respuesta.
+- Lista general (inglés): Additionally (sobre todo al inicio de frase), align with, boasts (por "has"), bolstered, crucial, deep dive, delve, emphasizing, enduring, enhance, fostering, garner, highlight (verbo), interplay, intricate / intricacies, landscape (abstracto), meticulous / meticulously, pivotal, robust, showcase, tapestry (abstracto), testament, underscore (verbo), valuable, vibrant.
+- Por época, según el artículo (aproximado):
+  - 2023 a mediados de 2024 (GPT-4): Additionally, boasts, bolstered, crucial, delve, emphasizing, enduring, garner, intricate, interplay, key, landscape, meticulously, pivotal, underscore, tapestry, testament, valuable, vibrant.
+  - Mediados de 2024 a mediados de 2025 (GPT-4o): align with, bolstered, crucial, emphasizing, enhance, enduring, fostering, highlighting, pivotal, showcasing, underscore, vibrant.
+  - Mediados de 2025 a mediados de 2026 (GPT-5): emphasizing, enhance, highlighting, showcasing y las palabras de cobertura de prensa de la sección 1.
+  - Desde mediados de 2026 (GPT-6): challenge, clearer, dependable, echoed, foster, leverage, matters, multifaceted, practical, prioritize, quietly, steady, universally. Además, muchos más puntos y comas, con frases de entre 8 y 20 palabras.
+  - Grok: palabras "científicas" como causal, empirical, correlate, y todavía underscore.
+- Equivalentes frecuentes en español: además (en serie), crucial, fundamental, clave (como adjetivo comodín), profundizar, sumergirse, adentrarse, panorama, entramado, tapiz, testimonio, subrayar, resaltar, destacar, potenciar, fomentar, impulsar, aprovechar, robusto, integral, multifacético, sólido, práctico, priorizar, discretamente, constante, sinergia, meticuloso, invaluable, vibrante, "en la era digital", "en un mundo cada vez más", "navegar los desafíos", "desbloquear el potencial".
+
+Reescritura: la palabra concreta. "Fomentar la colaboración" pasa a "reunir a los equipos los martes". "Potenciar" pasa a "subir de X a Y".
+
+### 2.2 Evitar "es" y "tiene"
+
+serves as, stands as, marks, functions as, represents, boasts, features, maintains, offers, refers to. En español: "se erige como", "funge como", "sirve como", "representa", "se posiciona como", "cuenta con", "ostenta", "ofrece".
+
+Reescritura: "es", "tiene", "hay". El tiempo compuesto normal ("ha sido presentado") no es señal.
+
+### 2.3 Paralelismos negativos
+
+- "No solo X, sino también Y". "No es solo X, es Y".
+- "No es X, es Y". "Nada de X, nada de Y, solo Z".
+- "Y en lugar de X" / "Y más que X". Es la forma más común en los modelos recientes.
+
+Reescritura: afirma Y directamente. Menciona X solo si alguien de verdad lo cree.
+
+### 2.4 Regla de tres
+
+Tríos de adjetivos o frases cortas para parecer completo ("rápido, eficiente y seguro"). Suelen tapar un análisis superficial.
+
+Reescritura: la cantidad real de elementos. Uno o dos suelen bastar.
+
+### 2.5 Definir una lista o un tema general como si fuera una cosa
+
+"La gestión de riesgos en minería se refiere a..." como primera frase de un texto que solo enumera casos.
+
+Reescritura: entra directo al contenido.
+
+## 3. Estilo y formato
+
+| Patrón | Cómo reescribir |
+|---|---|
+| Títulos Con Mayúscula En Cada Palabra | Solo la primera palabra y los nombres propios, como manda la norma en español. |
+| Negrita en exceso, o asteriscos sueltos | Negrita solo para lo que el lector debe encontrar de un vistazo. |
+| Listas con encabezado en negrita y dos puntos ("**Rendimiento:** El rendimiento mejoró...") | Frase sin etiqueta, o párrafo. |
+| Niveles de título mal usados (varios títulos principales) | Un título principal; secciones por debajo. |
+| Emoji al inicio de títulos o viñetas | Ninguno, salvo que el formato lo pida. |
+| Comillas y apóstrofos curvos (“ ” ‘ ’) mezclados con rectos | Comillas rectas, o latinas si el contexto lo pide, pero siempre las mismas. |
+| Rayas largas (—) en exceso | Usa coma, punto o paréntesis. Ojo: el artículo dice que los modelos nuevos ya evitan la raya y ahora abusan del punto y de frases de 8 a 20 palabras. No conviertas cada raya en un punto. Varía el largo. |
+| Frases de largo uniforme | Mezcla frases cortas con alguna larga cuando la idea lo pida. |
+
+## 4. Frases dirigidas al usuario (restos de chat)
+
+| Patrón | Ejemplos | Cómo reescribir |
+|---|---|---|
+| Comunicación de chatbot | I hope this helps, Of course!, Certainly!, You're absolutely right!, Would you like..., let me know, here is a..., "revisa antes de publicar". En español: "¡Claro!", "¡Por supuesto!", "Espero que te sirva", "¿Quieres que...?", "Aquí tienes", "No dudes en..." | Bórralas del texto final. |
+| Descargos sobre fuentes disponibles | While specific details are limited, not widely documented, in the available sources, based on available information. "Aunque los detalles son limitados", "no está ampliamente documentado", "según la información disponible" | Di lo que se sabe y de dónde. Si no se sabe, dilo una vez y no especules. |
+| Descargos didácticos (2023-2024) | "it's important to note". "Es importante señalar", "cabe destacar", avisos de seguridad que nadie pidió | Borra el preámbulo. |
+| Descargos nuevos (desde mediados de 2026) | "[afirmación] debe tratarse como... más que como...", "la información disponible no basta por sí sola para establecer...", "no debe confundirse con..." | Afirma lo que sabes. Aclara una confusión solo si es real y probable. |
+| Plantillas y marcadores sin rellenar | "[Describe aquí...]", "[Año]", "2025-XX-XX", INSERT_SOURCE_URL, PASTE_..._HERE, example.com/source1 | Rellena con el dato real o pregunta antes de entregar. |
+| Rechazos y fecha de corte (antiguo) | "as an AI language model", "as of my last knowledge update", "I'm sorry". "Como modelo de lenguaje...", "según mi última actualización" | Elimínalos. |
+| Resúmenes de cierre (antiguo) | In summary, In conclusion, Overall. "En resumen", "En conclusión", "En definitiva" | Termina con el último dato útil o el paso siguiente. |
+
+## 5. Marcas técnicas y citas
+
+- Markdown donde no corresponde: asteriscos, #, separadores --- o ----, enlaces [texto](url), bloques con ```. Es la señal más inequívoca.
+- Restos de citas internas: `contentReference[oaicite:1]`, `turn0search0`, el carácter ↩ junto a notas.
+- Parámetros de rastreo: utm_source=chatgpt.com, utm_source=openai, utm_source=copilot.com, referrer=grok.com. Prueban que se usó la herramienta, no que escribió el texto.
+- Enlaces rotos que nunca existieron, DOI que no resuelven o llevan a otro artículo, ISBN inválidos, libros citados sin página o con páginas que no respaldan lo dicho.
+- Referencias declaradas y no usadas, o usadas y no declaradas.
+- Fechas de consulta que no calzan.
+- Texto cortado a mitad de frase.
 
 Reescritura: limpia todo. Toda cita debe ser verificable. Si no puedes verificarla, no la pongas.
 
-## F. Señales de contexto
+## 6. Informes de cambios y comentarios
 
-- Cambio brusco de estilo respecto del resto del texto del autor. Ajusta el registro al que el usuario ya usa (mira sus textos anteriores si están disponibles).
-- Texto demasiado pulido y genérico para su propósito (un mensaje de WhatsApp con estructura de informe). Adapta largo y formato al canal.
+Aplica también a cómo se le explica al usuario lo que se hizo.
 
-## Lo que NO es señal fiable (no lo "corrijas" por eso)
+- Resúmenes de edición con fórmulas de cumplimiento: "me aseguré de que se ajustara a", "refiné", "mejoré", "enriquecí", "optimicé", "en cumplimiento de", "tono neutral", "claridad", "fluidez".
+- Procedimiento declarado: "preservé", "conservé", "evité", "me aseguré", "con el objetivo de".
+- Presumir fuentes: "añadí información verificada", "con fuentes independientes".
+- Enumerar parámetros y marcas técnicas en vez de decir qué cambió en el contenido.
+- Tono de oficinista o servicio al cliente: "revisé cuidadosamente", disculpas por molestias que "puedan haberse causado", "si encuentras algún problema, indícamelo y trataré de resolverlo".
+- Comentarios largos con subtítulos y Markdown.
 
-Según la misma página: la buena ortografía y gramática, el vocabulario formal, mezclar registros, usar conectores, o el formato de carta no prueban nada por sí solos. Los detectores automáticos de IA tampoco son fiables. El objetivo es escribir bien y concreto, no meter errores a propósito.
+Reescritura: di qué cambió en el contenido, en una o dos frases. "Cambié el título y corregí la fecha de la sección 2."
 
-## Revisión final rápida
+## 7. Contexto
 
-Antes de entregar, comprueba:
+- Cambio brusco de estilo respecto de cómo escribe la persona. Ajusta el registro al del usuario.
+- Páginas personales con plantilla ("Sobre mí", "Mis intereses", "¡Conectemos!") con emojis y listas en negrita.
+- Diferencias entre modelos: ChatGPT y Grok tienden a hablar del "contexto más amplio"; Gemini y Claude son más concisos.
+- Sesgos: fuentes occidentales por defecto e invenciones en temas o idiomas con poca información.
 
-- [ ] Ninguna palabra de la lista B sin necesidad.
-- [ ] Sin "no solo... sino también", sin tríos forzados, sin "desde X hasta Y" falso.
-- [ ] Sin gerundios de relleno al final de frase.
-- [ ] Sin "En resumen" ni cierre que repita.
-- [ ] Sin rayas, emojis, negritas de adorno ni comillas mezcladas.
-- [ ] Sin frases de chatbot, adulación ni avisos de fecha de corte.
-- [ ] Sin marcadores "[...]" ni restos técnicos.
-- [ ] Cada afirmación tiene sujeto concreto y, si se puede, un número o fuente.
+## 8. Lo que suena humano, según el artículo
+
+Las personas usan más que la IA:
+
+- "Es", "hay", "tiene".
+- Verbos simples: escribió (no "fue autor de"), se mudó (no "se trasladó"), usó (no "utilizó"), intentó, murió (no "falleció").
+- Superlativos y afirmaciones definitivas: "uno de los mejores", "el único", "el primero".
+- Matices e intensificadores: "muy", "quizás", "suele".
+- Construcciones algo largas: "como resultado de", "para poder", "el hecho de que".
+
+Una persona también puede explicar por qué escribió algo y corregir su error.
+
+## 9. Lo que NO es señal fiable
+
+El artículo advierte que acusar en falso ahuyenta a la gente. No prueban nada por sí solos:
+
+- Gramática perfecta.
+- Mezclar registros, o un tono a la vez frío y emotivo.
+- Prosa "sosa" o "robótica".
+- Prosa elegante, académica o formal. Solo ciertas palabras concretas delatan.
+- Conectores sueltos (Además, En consecuencia, Cabe señalar). La IA antigua abusaba de ellos, pero las personas también los usan.
+- Una palabra de la lista aislada, un enlace roto aislado, hablar de desafíos, un "ha sido presentado".
+- Los detectores automáticos (GPTZero, Pangram): aciertan más que el azar, pero fallan bastante. Las personas tampoco lo hacen mucho mejor.
+
+Por eso el objetivo es escribir concreto y verificable, no meter errores a propósito.
 
 ## Ejemplo
 
@@ -105,6 +153,6 @@ Antes:
 > En el panorama actual, la seguridad laboral juega un papel crucial, no solo para proteger a los trabajadores, sino también para potenciar la productividad. Además, las empresas que fomentan una cultura preventiva se erigen como referentes del sector, destacando su compromiso con la excelencia. En resumen, invertir en prevención es fundamental.
 
 Después:
-> Las faenas con inspección diaria de equipos tuvieron un 30 % menos de accidentes con tiempo perdido el último año. Esa inspección toma diez minutos por turno.
+> Las faenas que inspeccionan los equipos cada día tuvieron un 30 % menos de accidentes con tiempo perdido el último año, y la inspección toma unos diez minutos por turno.
 
-(Si no hay cifra real, se pregunta por ella o se escribe algo verificable. No se inventa.)
+Si no hay cifra real, se pregunta por ella o se escribe algo verificable. No se inventa.
